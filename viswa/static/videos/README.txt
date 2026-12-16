@@ -1,0 +1,1 @@
+Place your finished 5-minute MP4 file here and name it blood-donation-process.mp4. The website player will serve it locally at /static/videos/blood-donation-process.mp4. The MP4 video itself was not attached or generated in this chat.
